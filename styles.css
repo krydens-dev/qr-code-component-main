@@ -1,5 +1,5 @@
 :root {
-  --font-primary: "Outfit";
+  --font-primary: "Outfit", Arial;
   --background-color: rgb(213, 225, 239);
   --card-background-color: rgb(255, 255, 255);
   --card-title-color: rgb(31, 49, 79);
@@ -10,6 +10,10 @@
   box-sizing: border-box;
   margin: 0;
   padding: 0;
+}
+
+html {
+  font-size: 16px;
 }
 
 body {
@@ -27,35 +31,35 @@ body {
 
 .card {
   background-color: var(--card-background-color);
-  border-radius: 20px;
+  border-radius: 1.25rem;
   box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.1);
-  padding: 16px;
+  padding: 1rem;
   text-align: center;
-  width: 320px;
+  width: 20rem;
 }
 
 .qr-image {
-  border-radius: 10px;
-  margin-bottom: 20px;
+  border-radius: 0.625rem;
+  margin-bottom: 1.25rem;
   width: 100%;
 }
 
 .card-qr-title {
   color: var(--card-title-color);
   font-weight: 700;
-  font-size: 22px;
+  font-size: 1.375rem;
   line-height: 1.2;
-  margin-bottom: 15px;
+  margin-bottom: 0.9375rem;
 }
 
 .card-qr-description {
   color: var(--card-qr-description-color);
   font-weight: 300;
-  font-size: 15px;
-  letter-spacing: 0.2px;
+  font-size: 0.9375rem;
+  letter-spacing: 0.0125rem;
   line-height: 1.4;
-  margin-bottom: 25px;
-  padding: 0 10px;
+  margin-bottom: 1.5625rem;
+  padding: 0 0.625rem;
 }
 
 .attribution {
