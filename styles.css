@@ -1,3 +1,11 @@
+:root {
+  --font-primary: "Outfit";
+  --background-color: rgb(213, 225, 239);
+  --card-background-color: rgb(255, 255, 255);
+  --card-title-color: rgb(31, 49, 79);
+  --card-qr-description-color: rgb(104, 119, 141);
+}
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -5,27 +13,56 @@
 }
 
 body {
-  background-color: rgb(215, 225, 238);
+  background-color: var(--background-color);
+  font-family: var(--font-primary);
   height: 100vh;
 }
 
 .container {
-  border: 1px solid red;
+  align-items: center;
   display: flex;
   justify-content: center;
-  align-items: center;
-  min-height: 100vh;
+  min-height: 95vh;
 }
 
 .card {
-  width: 320px;
-  border: 1px solid blue;
+  background-color: var(--card-background-color);
   border-radius: 20px;
-  padding: 15px;
-  background-color: white;
+  box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.1);
+  padding: 16px;
+  text-align: center;
+  width: 320px;
 }
 
 .qr-image {
-  width: 100%;
   border-radius: 10px;
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+.card-qr-title {
+  color: var(--card-title-color);
+  font-weight: 700;
+  font-size: 22px;
+  line-height: 1.2;
+  margin-bottom: 15px;
+}
+
+.card-qr-description {
+  color: var(--card-qr-description-color);
+  font-weight: 300;
+  font-size: 15px;
+  letter-spacing: 0.2px;
+  line-height: 1.4;
+  margin-bottom: 25px;
+  padding: 0 10px;
+}
+
+.attribution {
+  font-size: 0.6875rem;
+  text-align: center;
+}
+
+.attribution a {
+  color: hsl(228, 45%, 44%);
 }
